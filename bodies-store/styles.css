@@ -1,0 +1,103 @@
+/* 🌸 VARIABLES DE COLORES */
+/* 👉 Aquí puedes cambiar TODA la estética fácilmente */
+:root {
+    --rosa: #f6b1c3;     /* Rosa femenino */
+    --morado: #b28ddb;   /* Morado suave */
+    --blanco: #ffffff;
+    --texto: #4a2c40;
+}
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* 🌊 Fondo con degradado y ondas */
+.background-wave {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, var(--rosa), var(--morado));
+    z-index: -1;
+}
+
+/* 💖 Encabezado */
+header {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--blanco);
+}
+
+header h1 {
+    font-size: 2.5rem;
+}
+
+/* 🛍️ Sección de productos */
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    padding: 30px;
+}
+
+/* 👗 Tarjeta del body */
+.card {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Imagen del producto */
+.card img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+/* Texto */
+.card h3 {
+    color: var(--texto);
+    margin: 10px 0;
+}
+
+.price {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* 👗 Selector de talla */
+select {
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+/* 📲 Botón WhatsApp */
+button {
+    background: linear-gradient(135deg, var(--rosa), var(--morado));
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+/* Efecto al pasar el mouse */
+button:hover {
+    opacity: 0.9;
+}
+
+/* 🌸 Footer */
+footer {
+    text-align: center;
+    color: white;
+    padding: 15px;
+}
